@@ -52,7 +52,7 @@ python3 task_pkg/tasks/thomson-large-n/tests/check.py submission
 
 - **Agentic Workflow**: Google Antigravity (`agy`) CLI with Gemini models for solver iteration, packaging, and audit workflows.
 - **Numerical Stack**: Python 3 with NumPy and SciPy (`scipy.optimize`, `scipy.spatial`) driving the GCC-compiled OpenMP/AVX2 shared library (`thomson_c.c` -> `thomson_c.so`).
-- **Execution & Verification**: Linux Compute Engine VM execution inside `tmux` sessions, deterministic submission verification via `task_pkg/tasks/thomson-large-n/tests/check.py`, and repository management via GitHub CLI (`gh`).
+- **Execution & Verification**: Linux compute engine VM execution, deterministic submission verification via `task_pkg/tasks/thomson-large-n/tests/check.py`, and repository management via GitHub CLI (`gh`).
 
 ## 4. Literature References
 
@@ -64,4 +64,4 @@ python3 task_pkg/tasks/thomson-large-n/tests/check.py submission
 
 ## 5. Contributor
 
-- `radiatus-generis` (`Demetrio Belenky <radiatus-generis@users.noreply.github.com>`)
+Contributor: Demetrio Belenky | Independent researcher | radiatus-generis | solver
