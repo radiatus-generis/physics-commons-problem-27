@@ -48,7 +48,13 @@ Both `submission/thomson.json` and `checkpoints_p27.json` produce identical `che
 python3 task_pkg/tasks/thomson-large-n/tests/check.py submission
 ```
 
-## 3. Literature References
+## 3. Tools Used
+
+- **Agentic Workflow**: Google Antigravity (`agy`) CLI with Gemini models for solver iteration, packaging, and audit workflows.
+- **Numerical Stack**: Python 3 with NumPy and SciPy (`scipy.optimize`, `scipy.spatial`) driving the GCC-compiled OpenMP/AVX2 shared library (`thomson_c.c` -> `thomson_c.so`).
+- **Execution & Verification**: Linux Compute Engine VM execution inside `tmux` sessions, deterministic submission verification via `task_pkg/tasks/thomson-large-n/tests/check.py`, and repository management via GitHub CLI (`gh`).
+
+## 4. Literature References
 
 - D. J. Wales and S. Ulker, "Structure and dynamics of spherical crystals characterized for the Thomson problem," *Phys. Rev. B* **74**, 212101 (2006).
 - D. J. Wales, H. McKay, and E. L. Altschuler, "Defect motifs for spherical topologies," *Phys. Rev. B* **79**, 224115 (2009).
@@ -56,6 +62,6 @@ python3 task_pkg/tasks/thomson-large-n/tests/check.py submission
 - E. L. Altschuler and A. Pérez-Garrido, "Defect free global minima in Thomson's problem of charges on a sphere," *Phys. Rev. E* **73**, 036108 (2006).
 - P. Amore and D. J. Wales, "Efficient searches for low-energy structures in clusters with thousands of particles: application to the Thomson problem," *J. Chem. Phys.* **165**, 164104 (2026), arXiv:2610.08122.
 
-## 4. Contributor
+## 5. Contributor
 
 - `radiatus-generis` (`Demetrio Belenky <radiatus-generis@users.noreply.github.com>`)
