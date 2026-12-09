@@ -1,0 +1,10 @@
+# Scratch logs and run outputs
+*.log
+
+# Backup JSON files
+*.bak.json
+submission/thomson_l0_backup.json
+
+# Python cache
+__pycache__/
+*.py[cod]

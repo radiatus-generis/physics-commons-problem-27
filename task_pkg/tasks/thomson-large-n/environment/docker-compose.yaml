@@ -1,0 +1,47 @@
+services:
+  main:
+    build:
+      context: ${CONTEXT_DIR:-.}
+    entrypoint: ["/bin/sh", "/opt/opb/opb-proxy-client.sh"]
+    command: ["sleep", "infinity"]
+    network_mode: none
+    environment:
+      http_proxy: http://127.0.0.1:3128
+      https_proxy: http://127.0.0.1:3128
+      HTTP_PROXY: http://127.0.0.1:3128
+      HTTPS_PROXY: http://127.0.0.1:3128
+      NO_PROXY: localhost,127.0.0.1,::1
+      no_proxy: localhost,127.0.0.1,::1
+      SSL_CERT_FILE: /etc/ssl/certs/ca-certificates.crt
+      REQUESTS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
+      PIP_CERT: /etc/ssl/certs/ca-certificates.crt
+      CURL_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
+      GIT_SSL_CAINFO: /etc/ssl/certs/ca-certificates.crt
+      NODE_EXTRA_CA_CERTS: /usr/local/share/ca-certificates/opb-egress.crt
+      NODE_USE_ENV_PROXY: "1"
+    cap_drop: [NET_ADMIN, NET_RAW]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      opb-egress:
+        condition: service_healthy
+    volumes:
+      - opb-egress:/run/opb-egress:ro
+  opb-egress:
+    build:
+      context: ${CONTEXT_DIR:-.}
+      dockerfile: Dockerfile.egress
+    # Harbor attaches this service to its phase-controlled namespace.
+    # Only the local socket is available to main.
+    environment:
+      OPB_MODEL_API_HOSTS: ${OPB_MODEL_API_HOSTS:-}
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD-SHELL", "test -s /run/opb-egress/ca.pem && test -S /run/opb-egress/proxy.sock"]
+      interval: 1s
+      timeout: 2s
+      retries: 60
+    volumes:
+      - opb-egress:/run/opb-egress
+volumes:
+  opb-egress: {}

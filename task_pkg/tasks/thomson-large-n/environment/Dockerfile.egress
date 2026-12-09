@@ -1,0 +1,5 @@
+FROM mitmproxy/mitmproxy:12.2.1@sha256:743b6cdc817211d64bc269f5defacca8d14e76e647fc474e5c7244dbcb645141
+COPY opb_policy.py egress_filter.py egress-ids.json opb_proxy_relay.py opb-proxy-server.sh /opt/opb-egress/
+RUN chmod -R a+rX /opt/opb-egress
+ENV PYTHONPATH=/opt/opb-egress HOME=/tmp
+ENTRYPOINT ["/bin/sh", "/opt/opb-egress/opb-proxy-server.sh"]

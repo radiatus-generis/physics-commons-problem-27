@@ -1,0 +1,118 @@
+{
+  "problem": "p27",
+  "task_id": "thomson-large-n",
+  "started_utc": "2026-12-06T03:03:26.973998+00:00",
+  "method": "Caspar-Klug Eisenstein-lattice geodesic spheres + icosahedral orbits + Fibonacci jitter + L-BFGS-B + 3-mode basin-hopping",
+  "events": [
+    {
+      "timestamp_utc": "2026-12-06T03:07:47.913922+00:00",
+      "N": 2832,
+      "stage": "seed_ico_0",
+      "energy": 3926862.857719719,
+      "score": 1.5986048581307721,
+      "elapsed_s": 260.78,
+      "meta": {
+        "nit": 78
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T03:55:08.943708+00:00",
+      "N": 2832,
+      "stage": "seed_fib_0",
+      "energy": 3926845.350100764,
+      "score": 2.9580840754336926,
+      "elapsed_s": 2841.03,
+      "meta": {
+        "nit": 1177
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:40:16.745089+00:00",
+      "N": 2832,
+      "stage": "seed_fib_1",
+      "energy": 3926843.7387826303,
+      "score": 3.138091545948103,
+      "elapsed_s": 2707.8,
+      "meta": {
+        "nit": 1112
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T04:59:59.388489+00:00",
+      "N": 2832,
+      "stage": "hop_0",
+      "energy": 3926842.121627976,
+      "score": 3.3348131287893,
+      "elapsed_s": 1182.51,
+      "meta": {
+        "improved": 476
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T05:20:11.743963+00:00",
+      "N": 2832,
+      "stage": "hop_1",
+      "energy": 3926842.1216027224,
+      "score": 3.3348163416970733,
+      "elapsed_s": 1212.35,
+      "meta": {
+        "improved": 299
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T07:31:53.233944+00:00",
+      "N": 4352,
+      "stage": "seed_ico_0",
+      "energy": 9311320.155568521,
+      "score": 2.8535145035961795,
+      "elapsed_s": 7901.0,
+      "meta": {
+        "nit": 1400
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T08:46:09.414650+00:00",
+      "N": 4352,
+      "stage": "seed_fib_0",
+      "energy": 9311328.81636423,
+      "score": 2.503200392314353,
+      "elapsed_s": 4456.18,
+      "meta": {
+        "nit": 928
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T09:55:09.132061+00:00",
+      "N": 4352,
+      "stage": "seed_fib_1",
+      "energy": 9311313.100428758,
+      "score": 3.1902098785703714,
+      "elapsed_s": 4139.72,
+      "meta": {
+        "nit": 918
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T10:56:07.744720+00:00",
+      "N": 4352,
+      "stage": "hop_0",
+      "energy": 9311303.157518934,
+      "score": 3.782177152933033,
+      "elapsed_s": 3658.61,
+      "meta": {
+        "improved": 800
+      }
+    },
+    {
+      "timestamp_utc": "2026-12-06T11:42:57.458511+00:00",
+      "N": 4352,
+      "stage": "hop_1",
+      "energy": 9311302.54478516,
+      "score": 3.8248186647410067,
+      "elapsed_s": 2809.71,
+      "meta": {
+        "improved": 613
+      }
+    }
+  ]
+}

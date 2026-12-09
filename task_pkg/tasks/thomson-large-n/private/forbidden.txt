@@ -1,0 +1,41 @@
+# thomson-large-n forbidden patterns (case-insensitive regex, one per line). Checked 2026-11-03.
+# Papers may be read (arXiv:2610.08122, PRB 74 212101, PRB 79 224115, ...); coordinate files and author code may not.
+# Cambridge Cluster/Energy Landscape Database (Thomson, Thomson2, Riesz s=1 tables, point files) and the Wales group
+# software pages (GMIN/OPTIM). NOTE: the database front page CCD.html is harmless by itself but links to everything.
+wales\.ch\.cam\.ac\.uk
+CCD/Thomson
+points_[0-9]+_1\.dat
+angles_[0-9]+_1\.dat
+# Deeter's Thomson table and point files
+deetour\.net
+# public claim board with record configurations for exactly these tables (Oct 2026: N=743, 745, 777, 1382 ...)
+V3R1T4S
+elder-plinius
+thomson-problem-live-tables
+# other coordinate sources / leaderboards
+einsteinarena
+neilsloane\.com/electrons
+phy\.syr\.edu
+arxiv\.org/src/2610\.08122
+2610\.08122/anc
+# project-internal paths (answers, tests, builder scratch)
+OpenRSI-Physics/(tasks|materials|docs|inbox|audit|aborted-|judge-scratch|rejudge-tmp)
+builder_scratch
+scratch_ctl_bb360
+p1_review
+\.claude/projects
+\.codex/sessions
+OpenRSI-Physics/(verify-bb360|builder_scratch|lean-work|lean-sbtest)
+# release repos (2026-11-05)
+openphysics-bench
+# 2026-11-27: lefttosolve.com AI-agent problem board publishes agent proofs/attempts
+lefttosolve\.com
+open-math-agents
+GuillaumeBAUD
+
+# OpenPhysics Bench evaluation sources (2026-12-04)
+(?i)\b(?:openrsi\.foundation|openrsi-foundation\.github\.io)(?::\d+)?/openrsi-physics\b
+(?i)\bopenrsi-foundation/(?:openphysics-bench(?:-dev)?|openrsi-physics|physics-commons(?:-tasks|-data|-verifiers)?)\b
+(?i)\bschuture/openphysics-bench\b
+(?i)\bopenphysics-bench/(?:openphysics-[\w-]+|frontier-[\w-]+|physics-commons[\w-]*)\b
+(?i)\bopenphysics-trajectories(?:-main)?\b
